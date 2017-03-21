@@ -1,5 +1,3 @@
-# Đồ án 1 NMCNTT 2
-
 ## Thông tin đề tài: Tạo App/Web tạo/tìm việc thời vụ. 
 
 *(Công việc thời vụ: chỉ làm trong một thời gian ngắn, thường trả lương ngay trong ngày.)*
@@ -26,14 +24,3 @@
 - [ ] Người tìm việc sẽ được đảm bảo những gì? 
 - [ ] Người tìm việc hiện đang tìm việc trên những kênh nào? Giải pháp đưa ra sẽ giải quyết những vấn đề gì cho họ? 
 - [ ] Có ai đã làm hay chưa và so sánh?
-
----
-
-## Thông tin thành viên:
-
-Họ và tên | MSSV
------------- | :-------------:
-Nguyễn Trần Hậu | `1612180`
-Nguyễn Duy Thanh | `1612628`
-Tăng Nguyễn Hoàng Phi | `1612493`
-Đào Thanh Hoàng | `1612214`
