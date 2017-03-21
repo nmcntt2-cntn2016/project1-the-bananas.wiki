@@ -1,4 +1,4 @@
-## Thông tin đề tài: Tạo App/Web tạo/tìm việc thời vụ. 
+## Tạo App/Web tạo/tìm việc thời vụ. 
 
 *(Công việc thời vụ: chỉ làm trong một thời gian ngắn, thường trả lương ngay trong ngày.)*
 
